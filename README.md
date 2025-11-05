@@ -68,3 +68,5 @@ Like saving a version.
 #### git init
 ##### Initializes a new repository 
 GIT starts keeping track of everything that happens within the project
+
+By initializing a GIT repository, GIT creates a hidden .git folder where it store all the changes and versions of the code and files in that folder. Don't delete this folder!
