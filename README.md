@@ -56,3 +56,15 @@ Remove (delete) command fallowed by file name removes/deletes that file
 #### rmdir
 ##### Remove Directory 
 Remove Directory command fallowed by a directory name removes or deletes that directory, but only if that directory is empty!!! If its not empty, this will not work.
+___
+
+### GIT releted terms and commands
+
+We can think of a GIT repository as a container around your project, that tracks the complete history of everything  inside of that project and all the changes.
+
+Commits (revisions), we can think of commit like taking a snapshot of your code at that moment in time and saving that snapshot. 
+Like saving a version.
+
+#### git init
+##### Initializes a new repository 
+GIT starts keeping track of everything that happens within the project
