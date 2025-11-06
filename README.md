@@ -70,3 +70,21 @@ Like saving a version.
 GIT starts keeping track of everything that happens within the project
 
 By initializing a GIT repository, GIT creates a hidden .git folder where it store all the changes and versions of the code and files in that folder. Don't delete this folder!
+
+#### How GIT Tracks Changes
+
+##### Working directory
+##### Staging area
+##### Repository (commit history)
+
+#### git status
+Shows the status of current files and their status (new, tracked or not, staged or not commited or not, etc...)
+
+#### git add /file name/ (fallowed by file name, ex. git add about.html)
+To add a new or changed file to the staging area
+
+#### git add .
+Git add all. To add everthing to the staging area.
+
+#### git commit -m "Our first commit"
+Takes everything from the staging area and save them to the commit history, fallowed by a message with -m and "Some message"
