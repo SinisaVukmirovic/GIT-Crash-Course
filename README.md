@@ -88,3 +88,7 @@ Git add all. To add everthing to the staging area.
 
 #### git commit -m "Our first commit"
 Takes everything from the staging area and save them to the commit history, fallowed by a message with -m and "Some message"
+
+#### git log
+Shows the history of the project
+Contains unique git hash number, name of the author of the commit, date and time of the commit and commit message. 
