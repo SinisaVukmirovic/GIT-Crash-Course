@@ -92,3 +92,15 @@ Takes everything from the staging area and save them to the commit history, fall
 #### git log
 Shows the history of the project
 Contains unique git hash number, name of the author of the commit, date and time of the commit and commit message. 
+
+#### git restore --staged /name of file/
+To restore the file from the staging area, we can use git restore command, fallowed by --staged flag and /file name/
+
+#### git restore 
+GIT restore command, without the --staged flag, restored the file to its last/previous commit we made
+
+#### git revert
+Undoes a previous commit by making a new commit on top of your history
+
+#### git reset
+Moves your project back to a previous commit
