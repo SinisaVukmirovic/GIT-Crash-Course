@@ -104,3 +104,11 @@ Undoes a previous commit by making a new commit on top of your history
 
 #### git reset
 Moves your project back to a previous commit
+
+#### git branch
+Lists all the branches in the project
+
+#### git switch /name of branch/
+To switch between branches, type git branch, fallowed by the name of the branch we want to switch to
+
+##### Makeing commit on the branch will only be added to that branches commit history! It wouldn't touch the main, or other, branch.
