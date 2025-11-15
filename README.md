@@ -108,7 +108,17 @@ Moves your project back to a previous commit
 #### git branch
 Lists all the branches in the project
 
+#### git branch /name of now branch/
+To create a new branch we use git branch command fallowed by a name of the branch
+
 #### git switch /name of branch/
 To switch between branches, type git branch, fallowed by the name of the branch we want to switch to
 
-##### Makeing commit on the branch will only be added to that branches commit history! It wouldn't touch the main, or other, branch.
+##### Making commit on the branch will only be added to that branches commit history! It wouldn't touch the main, or other, branch.
+
+#### git merge /name of branch we want to merge/
+To merge branches we use git merge command, fallowed by the name of branch we want to merge. We must be on the branch on which we want to merge the branch
+
+#### git branch -d /name of branch/
+To delete a branch we use git branch -d command, fallowed by the name of branch we want to delete. The branch we want to delete can't have uncommited changes on it.
+If the branch has uncommited changes on it and we still want to delete it, we can do it by using the uppercase D for delete flag, git branch -D /name of branch/
